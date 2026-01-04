@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Project Management - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="https://deepthought.education/assets/images/logo/logo.svg" alt="Deep Thought Logo">
+        </div>
+        <div class="nav-links">
+            <div class="icon-circle"><i class="fas fa-home"></i></div>
+            <div class="icon-circle"><i class="fas fa-tools"></i></div>
+            <div class="icon-circle notification">
+                <i class="fas fa-bell"></i>
+                <span class="badge"></span>
+            </div>
+            <div class="profile-pic">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=50" alt="User">
+            </div>
+            <div class="more-btn"><i class="fas fa-ellipsis-v"></i></div>
+        </div>
+    </header>
+
+    <div class="main-layout">
+        <!-- Journey Board (Left Sidebar) -->
+        <aside class="journey-board collapsed" id="journeyBoard">
+            <div class="board-header">
+                <span class="board-title">Journey Board</span>
+                <button id="toggleBtn"><i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="board-content">
+                <ul class="task-list">
+                    <li><strong>Explore the world of management</strong></li>
+                    <li>Technical Project Management</li>
+                    <li>Threadbuild</li>
+                    <li>Structure your Pointers</li>
+                    <li>4SA Method</li>
+                </ul>
+                <div class="collapsed-number">1</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="page-header">
+                <h1 class="main-title">Technical Project Management</h1>
+                <button class="btn-submit">Submit task</button>
+            </div>
+
+            <section class="intro-box">
+                <h2>Explore the world of management</h2>
+                <p>As a project manager, you play an important role in leading a project through initiation, planning, execution, monitoring, controlling and completion.</p>
+            </section>
+
+            <div class="asset-grid">
+                <!-- Card 1: Instagram Video with Custom Thumbnail -->
+                <div class="card">
+                    <div class="card-header">
+                        <span>Technical Project Management</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="card-body">
+                        <p class="description"><strong>Description:</strong> Story of Alignment Scope of Agility Specific Accountable Staggering Approach</p>
+                        <div class="video-container">
+                            <a href="https://www.instagram.com/reel/DGV63bPoJ9u/" target="_blank" class="video-link">
+                                <img src="data:image/jpeg;base64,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" alt="Instagram Reel" class="reel-thumb">
+                                <div class="play-btn-overlay"><i class="fas fa-play"></i></div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Threadbuild -->
+                <div class="card">
+                    <div class="card-header">
+                        <span>Threadbuild</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="card-body">
+                        <p class="description"><strong>Description:</strong> Watch the video and threadbuild, and jot out key threads while watching the video</p>
+                        <div class="thread-section">
+                            <div class="thread-head"><i class="fas fa-chevron-up"></i> Thread A</div>
+                            <div class="thread-inputs">
+                                <div class="input-group"><label>Sub thread 1</label><textarea placeholder="Enter Text here"></textarea></div>
+                                <div class="input-group"><label>Sub Interpretation 1</label><textarea placeholder="Enter Text here"></textarea></div>
+                            </div>
+                            <div class="thread-footer">
+                                <div class="footer-icons"><i class="fas fa-lightbulb"></i><i class="fas fa-message"></i><i class="fas fa-question-circle"></i><i class="fas fa-leaf"></i></div>
+                                <select><option>Select Categ</option></select>
+                                <select><option>Select Process</option></select>
+                            </div>
+                            <button class="add-thread-btn">+ Sub-thread</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Article Structure -->
+                <div class="card">
+                    <div class="card-header">
+                        <span>Structure your Pointers</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="card-body">
+                        <p class="description"><strong>Description:</strong> Write a 300 - 400 word article from your thread .</p>
+                        <div class="form-control">
+                            <label>Title</label>
+                            <input type="text" class="text-input">
+                        </div>
+                        <div class="form-control">
+                            <label>Content</label>
+                            <div class="editor-shell">
+                                <div class="editor-bar">File Edit View Insert Format Tools Table Help</div>
+                                <div class="editor-tools">
+                                    <i class="fas fa-undo"></i><i class="fas fa-redo"></i><i class="fas fa-expand-arrows-alt"></i>
+                                    <span class="format-tag">Paragraph</span>
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </div>
+                                <div class="editor-box"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: 4SA Method -->
+                <div class="card">
+                    <div class="card-header">
+                        <span>4SA Method</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="card-body">
+                        <p class="description"><strong>Description:</strong> To Explore more read more</p>
+                        <div class="method-box">
+                            <div class="method-head"><i class="fas fa-chevron-up"></i> Introduction</div>
+                            <div class="method-content">
+                                <p>The 4SA Method, How to bring a idea into progress?</p>
+                                <a href="#">See More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Notice Board (Right) -->
+        <aside class="notice-sidebar">
+            <div class="notice-title">N O T I C E &nbsp; B O A R D</div>
+        </aside>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="fab-container">
+        <div class="fab-item"><i class="fas fa-question"></i></div>
+        <div class="fab-item"><i class="fas fa-users"></i></div>
+        <div class="fab-item"><i class="fas fa-calendar-alt"></i></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
